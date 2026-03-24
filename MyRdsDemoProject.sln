@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32901.82
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyRdsDemoProject", "MyRdsDemoProject\MyRdsDemoProject.csproj", "{93889B8A-55B9-448F-9115-F3AF8257083A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93889B8A-55B9-448F-9115-F3AF8257083A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93889B8A-55B9-448F-9115-F3AF8257083A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93889B8A-55B9-448F-9115-F3AF8257083A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93889B8A-55B9-448F-9115-F3AF8257083A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1B66D2F-C100-4061-B04F-3DFA47B5C414}
+	EndGlobalSection
+EndGlobal

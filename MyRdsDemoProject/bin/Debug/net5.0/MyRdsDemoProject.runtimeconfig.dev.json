@@ -1,0 +1,8 @@
+{
+  "runtimeOptions": {
+    "additionalProbingPaths": [
+      "C:\\Users\\154506\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\154506\\.nuget\\packages"
+    ]
+  }
+}

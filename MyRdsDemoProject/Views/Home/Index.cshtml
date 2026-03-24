@@ -1,0 +1,26 @@
+﻿@model IEnumerable<UserDetailsEntity>
+
+<div class="row">
+    <div class="table-responsive">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>FirstName</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach(var item in Model)
+            {
+                <tr>
+                    <td>@item.userId</td>
+                    <td>@item.firstName</td>
+                    <td>@item.address</td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    </div>
+</div>
+
